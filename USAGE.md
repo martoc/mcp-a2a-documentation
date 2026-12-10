@@ -67,11 +67,11 @@ uv run a2a-docs-index stats
 
 ### Using the Container Image (Recommended)
 
-The `martoc/mcp-a2a-documentation` container image is published to Docker Hub with the documentation index pre-built. Available for `linux/amd64` and `linux/arm64`.
+The `ghcr.io/martoc/mcp-a2a-documentation` container image is published to the GitHub Container Registry with the documentation index pre-built. Available for `linux/amd64` and `linux/arm64`.
 
 ```bash
 # Pull and run the server
-docker run -i --rm martoc/mcp-a2a-documentation:latest
+docker run -i --rm ghcr.io/martoc/mcp-a2a-documentation:latest
 ```
 
 ### Local Development
@@ -104,7 +104,7 @@ Add to your project's `.mcp.json` to use the published container image:
   "mcpServers": {
     "a2a-documentation": {
       "command": "docker",
-      "args": ["run", "-i", "--rm", "martoc/mcp-a2a-documentation:latest"]
+      "args": ["run", "-i", "--rm", "ghcr.io/martoc/mcp-a2a-documentation:latest"]
     }
   }
 }
@@ -135,7 +135,7 @@ Add to your Claude Desktop configuration:
   "mcpServers": {
     "a2a-documentation": {
       "command": "docker",
-      "args": ["run", "-i", "--rm", "martoc/mcp-a2a-documentation:latest"]
+      "args": ["run", "-i", "--rm", "ghcr.io/martoc/mcp-a2a-documentation:latest"]
     }
   }
 }

@@ -68,7 +68,7 @@ run: ## Run the MCP server
 	@echo "==> Running MCP server..."
 	$(PYTHON) -m mcp_a2a_documentation.server
 
-DOCKER_IMAGE := martoc/mcp-a2a-documentation
+DOCKER_IMAGE := ghcr.io/martoc/mcp-a2a-documentation
 
 .PHONY: docker-build
 docker-build: ## Build Docker image
